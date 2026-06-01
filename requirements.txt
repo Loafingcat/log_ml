@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+streamlit
+matplotlib
+plotly
+fastapi
+uvicorn
+python-multipart
+SQLAlchemy
+psycopg2-binary
